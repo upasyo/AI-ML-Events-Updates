@@ -1999,6 +1999,30 @@
       "sent_at": "2026-11-27T19:02:46.158101+00:00",
       "source": "Meetup",
       "title": "Design Office Hours"
+    },
+    {
+      "date": "2026-12-01T01:00:00+00:00",
+      "id": "66546e092c667ef342d4db2bd156d0ad0be4ba6027c7e973a02a98d169625b30",
+      "registration_url": "https://www.meetup.com/ai-safety-awareness-group-seattle/events/317499194/",
+      "sent_at": "2026-11-29T17:57:25.537673+00:00",
+      "source": "Meetup",
+      "title": "AI Governance Overview: What\u2019s Happening in International AI Competition?"
+    },
+    {
+      "date": "2026-12-08T21:00:00+00:00",
+      "id": "4d9c4ff266348ee11ab1c94929d1e82cc27027c8cfc1201e5c3025c841b1e9dd",
+      "registration_url": "https://www.meetup.com/ai-builders-and-learners-seattle/events/316685014/",
+      "sent_at": "2026-11-29T17:57:25.537673+00:00",
+      "source": "Meetup",
+      "title": "AI Book Club: Reinforcement Learning from Human Feedback (RLHF)"
+    },
+    {
+      "date": "2026-12-14T17:00:00+00:00",
+      "id": "7a55d26c2e8b70ab3ff5742ce596d72722d6fd6c1e4b08f8ae27a8f27b1f94cd",
+      "registration_url": "https://www.meetup.com/ai-performance-engineering-meetup-seattle/events/317245724/",
+      "sent_at": "2026-11-29T17:57:25.537673+00:00",
+      "source": "Meetup",
+      "title": "GPU, CUDA, and PyTorch Performance Optimizations"
     }
   ]
 }
