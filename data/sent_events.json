@@ -2023,6 +2023,38 @@
       "sent_at": "2026-11-29T17:57:25.537673+00:00",
       "source": "Meetup",
       "title": "GPU, CUDA, and PyTorch Performance Optimizations"
+    },
+    {
+      "date": "2027-01-27T00:00:00+00:00",
+      "id": "5c0f78d171e03d9179adcc13b6f5b64a80fbd5b9763bbc523436127c6c12073c",
+      "registration_url": "https://www.eventbrite.com/d/online/free--events/ai-artificial-intelligence/",
+      "sent_at": "2026-11-30T22:41:55.790598+00:00",
+      "source": "Eventbrite",
+      "title": "Free Online Ai Artificial Intelligence Events | Eventbrite"
+    },
+    {
+      "date": "2026-12-05T19:00:00+00:00",
+      "id": "40f7be812bd7f8f4019cb9eef0ed52b7c05951dee3aee75d63b35cdce38cc611",
+      "registration_url": "https://www.meetup.com/meetup-group-philosophy101/events/317531595/",
+      "sent_at": "2026-11-30T22:41:55.790598+00:00",
+      "source": "Meetup",
+      "title": "Consciousness and Artificial Intelligence: Fundamental Philosophical Questions"
+    },
+    {
+      "date": "2026-12-06T17:00:00+00:00",
+      "id": "c25a00e258e579cbd75ab52c49c15689511e49c93efa55315d95594c8c63d271",
+      "registration_url": "https://www.meetup.com/aumos-seattle-ai-builders-open-source/events/317480893/",
+      "sent_at": "2026-11-30T22:41:55.790598+00:00",
+      "source": "Meetup",
+      "title": "Build and evaluate a retrieval workflow: evidence before confidence"
+    },
+    {
+      "date": "2026-12-10T17:00:00+00:00",
+      "id": "dc149b292991624e5272c3d70d484634d40e6ebbdd3f092151301cda92cc5cf9",
+      "registration_url": "https://www.meetup.com/portland-idea-to-ipo/events/317515667/",
+      "sent_at": "2026-11-30T22:41:55.790598+00:00",
+      "source": "Meetup",
+      "title": "AI Professional Certification Summit!"
     }
   ]
 }
