@@ -2055,6 +2055,14 @@
       "sent_at": "2026-11-30T22:41:55.790598+00:00",
       "source": "Meetup",
       "title": "AI Professional Certification Summit!"
+    },
+    {
+      "date": "2027-01-27T00:00:00+00:00",
+      "id": "ec33c384c04eba3de3cde5726951a49b5dc8b5389df310756bfa7c5cdc3f56ac",
+      "registration_url": "https://www.eventbrite.com/d/online/free--classes/ai/",
+      "sent_at": "2026-12-02T07:01:01.842397+00:00",
+      "source": "Eventbrite",
+      "title": "Free Online Ai Events | Eventbrite"
     }
   ]
 }
