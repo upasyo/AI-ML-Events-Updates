@@ -2063,6 +2063,14 @@
       "sent_at": "2026-12-02T07:01:01.842397+00:00",
       "source": "Eventbrite",
       "title": "Free Online Ai Events | Eventbrite"
+    },
+    {
+      "date": "2026-12-09T19:00:00+00:00",
+      "id": "8c4087c7ee6ec77b1809901c2277184846136f6673b872dde1e241d7a9eb4261",
+      "registration_url": "https://www.meetup.com/washington-smart-growth-success-hub/events/317646764/",
+      "sent_at": "2026-12-03T11:43:10.607757+00:00",
+      "source": "Meetup",
+      "title": "Discover AI-Powered Print-on-Demand for Beginners"
     }
   ]
 }
