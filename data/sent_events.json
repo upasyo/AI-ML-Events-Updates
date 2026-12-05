@@ -2079,6 +2079,86 @@
       "sent_at": "2026-12-04T18:06:40.538868+00:00",
       "source": "Meetup",
       "title": "Free Webinar: Vegan Winter Facial Routine for Dry Skin"
+    },
+    {
+      "date": "2026-12-06T17:00:00+00:00",
+      "id": "1291ba30c9d125d5a1d7f9c3b7c9218f2e0dca2ab300b71fead82e287b4e1b51",
+      "registration_url": "https://www.meetup.com/aumos-washington-dc-ai-builders-open-source/events/317480889/",
+      "sent_at": "2026-12-05T18:08:16.401229+00:00",
+      "source": "Meetup",
+      "title": "Frontier AI + Retrieval Workflow: Evidence Before Confidence"
+    },
+    {
+      "date": "2026-12-08T18:00:00+00:00",
+      "id": "66ecf9451fccccc6142b28a19394e748b6c0c8640e092b58c53d29af06bd5a40",
+      "registration_url": "https://www.meetup.com/entrepreneurnetworkinggroup/events/317485620/",
+      "sent_at": "2026-12-05T18:08:16.401229+00:00",
+      "source": "Meetup",
+      "title": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!"
+    },
+    {
+      "date": "2026-12-09T16:00:00+00:00",
+      "id": "d96abca32e88edd4de560b38b837c18b1a9dc0c5207d528a1a38aa37c4c41cc3",
+      "registration_url": "https://www.meetup.com/ac-iad/events/317500281/",
+      "sent_at": "2026-12-05T18:08:16.401229+00:00",
+      "source": "Meetup",
+      "title": "Applied AI Ethics MonthlyMixer - Where Innovation Meets Responsibility"
+    },
+    {
+      "date": "2026-12-09T17:00:00+00:00",
+      "id": "58fdffd15aabe96d7a44132dcb18d318c817bee9b8f3dbfd38911437e9057f87",
+      "registration_url": "https://www.meetup.com/the-ai-briefing-room/events/317625879/",
+      "sent_at": "2026-12-05T18:08:16.401229+00:00",
+      "source": "Meetup",
+      "title": "Where Your Next Customers Are: A Free Workshop for Business Owners [ONLINE]"
+    },
+    {
+      "date": "2026-12-13T17:00:00+00:00",
+      "id": "dca552108668dd98f9e5ea71a6828a87bf3cdcba3a1c5bc9d17f6fc3f64a64da",
+      "registration_url": "https://www.meetup.com/aumos-washington-dc-ai-builders-open-source/events/317480898/",
+      "sent_at": "2026-12-05T18:08:16.401229+00:00",
+      "source": "Meetup",
+      "title": "Make an agent safer to operate: permissions, tests and traces"
+    },
+    {
+      "date": "2026-12-14T17:00:00+00:00",
+      "id": "1610ec9ac93563d8e22aa1fa27f67019bebcf9a539bf14f96052e491369b9b90",
+      "registration_url": "https://www.meetup.com/ai-performance-engineering-meetup-arlington-va/events/317561948/",
+      "sent_at": "2026-12-05T18:08:16.401229+00:00",
+      "source": "Meetup",
+      "title": "GPU, CUDA, and PyTorch Performance Optimizations"
+    },
+    {
+      "date": "2026-12-14T20:00:00+00:00",
+      "id": "89a9b4b73d01ae52bd6a629b3485bbffa13776471dd40a4e19431ec3e7206ee8",
+      "registration_url": "https://www.meetup.com/washington-smart-growth-success-hub/events/317646364/",
+      "sent_at": "2026-12-05T18:08:16.401229+00:00",
+      "source": "Meetup",
+      "title": "Explore Eventbrite & Meetup for Promoting High-Ticket Webinars"
+    },
+    {
+      "date": "2026-12-16T18:00:00+00:00",
+      "id": "07dac79a7375eff1f919c94fb9474e64b78cc735dde3b560d94cc7d431522b22",
+      "registration_url": "https://www.meetup.com/washington-dc-cyber-security-for-control-systems/events/317707143/",
+      "sent_at": "2026-12-05T18:08:16.401229+00:00",
+      "source": "Meetup",
+      "title": "(CS)\u00b2AI Symposium: AI in OT Cybersecurity: Governing, Defending, & Skills"
+    },
+    {
+      "date": "2026-12-20T17:00:00+00:00",
+      "id": "f8623aa708ab213a0ed659a47e99e207e8bc3d14dd9a47b7024f678941cdf704",
+      "registration_url": "https://www.meetup.com/aumos-washington-dc-ai-builders-open-source/events/317480908/",
+      "sent_at": "2026-12-05T18:08:16.401229+00:00",
+      "source": "Meetup",
+      "title": "Open-source AI contribution clinic: reproduce, review and improve"
+    },
+    {
+      "date": "2026-12-22T21:00:00+00:00",
+      "id": "939bba416b8ad6f94803addc6f54a425b4c30ca70ff6918a4c59099124768738",
+      "registration_url": "https://www.meetup.com/ai-builders-and-learners-new-york/events/316685070/",
+      "sent_at": "2026-12-05T18:08:16.401229+00:00",
+      "source": "Meetup",
+      "title": "AI Book Club: An Illustrated Guide to AI Agents"
     }
   ]
 }
