@@ -2159,6 +2159,38 @@
       "sent_at": "2026-12-05T18:08:16.401229+00:00",
       "source": "Meetup",
       "title": "AI Book Club: An Illustrated Guide to AI Agents"
+    },
+    {
+      "date": "2026-12-12T19:00:00+00:00",
+      "id": "d9061cfcc2ccac6cc0d140b3faa5ce97e24bdb86f05d7a65a5a5a11ea47fdf49",
+      "registration_url": "https://www.meetup.com/meetup-group-philosophy101/events/317531596/",
+      "sent_at": "2026-12-07T22:59:10.832041+00:00",
+      "source": "Meetup",
+      "title": "Consciousness and Artificial Intelligence: Fundamental Philosophical Questions"
+    },
+    {
+      "date": "2026-12-13T17:00:00+00:00",
+      "id": "710429d07097553d94eb27edd1a6ca1ed88e3763490939f9291ace0d522d2a2b",
+      "registration_url": "https://www.meetup.com/aumos-seattle-ai-builders-open-source/events/317480900/",
+      "sent_at": "2026-12-07T22:59:10.832041+00:00",
+      "source": "Meetup",
+      "title": "Make an agent safer to operate: permissions, tests and traces"
+    },
+    {
+      "date": "2026-12-20T17:00:00+00:00",
+      "id": "9cf49bc8ea6d6399e3f575d023be97151c774ec3c47f2c6047f7a3040b2ee97b",
+      "registration_url": "https://www.meetup.com/aumos-seattle-ai-builders-open-source/events/317480913/",
+      "sent_at": "2026-12-07T22:59:10.832041+00:00",
+      "source": "Meetup",
+      "title": "Open-source AI contribution clinic: reproduce, review and improve"
+    },
+    {
+      "date": "2026-12-22T21:00:00+00:00",
+      "id": "9596a0fc81a715cbf6535e8b787a297948bcab75c833919f445c92aca7e360f5",
+      "registration_url": "https://www.meetup.com/ai-builders-and-learners-seattle/events/316685069/",
+      "sent_at": "2026-12-07T22:59:10.832041+00:00",
+      "source": "Meetup",
+      "title": "AI Book Club: An Illustrated Guide to AI Agents"
     }
   ]
 }
