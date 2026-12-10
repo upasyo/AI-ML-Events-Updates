@@ -2191,6 +2191,14 @@
       "sent_at": "2026-12-07T22:59:10.832041+00:00",
       "source": "Meetup",
       "title": "AI Book Club: An Illustrated Guide to AI Agents"
+    },
+    {
+      "date": "2026-12-15T17:00:00+00:00",
+      "id": "794da2b9ec78e69db291a916d9610bfd646933d412d387b808bed37b686bc906",
+      "registration_url": "https://www.meetup.com/ac-rdu/events/317661656/",
+      "sent_at": "2026-12-10T00:10:56.454005+00:00",
+      "source": "Meetup",
+      "title": "SheLeads - AI at Work for Working Women"
     }
   ]
 }
