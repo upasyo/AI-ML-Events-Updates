@@ -2199,6 +2199,70 @@
       "sent_at": "2026-12-10T00:10:56.454005+00:00",
       "source": "Meetup",
       "title": "SheLeads - AI at Work for Working Women"
+    },
+    {
+      "date": "2026-12-15T17:00:00+00:00",
+      "id": "2bb32742698e2eaa3e33114b5b5c59a8e34233b3b4fa0c84ded7e378eca9a447",
+      "registration_url": "https://www.meetup.com/ac-iad/events/317664119/",
+      "sent_at": "2026-12-13T01:16:38.387864+00:00",
+      "source": "Meetup",
+      "title": "SheLeads - AI at Work for Working Women"
+    },
+    {
+      "date": "2026-12-15T17:00:00+00:00",
+      "id": "e8d80b7ca939019e721d6028becd112ee39b12bc9618d964559bee4bfcf48fa8",
+      "registration_url": "https://www.meetup.com/the-ai-briefing-room/events/317707337/",
+      "sent_at": "2026-12-13T01:16:38.387864+00:00",
+      "source": "Meetup",
+      "title": "Teach AI Your Business: Offers, Clients and Voice in One Hour [ONLINE]"
+    },
+    {
+      "date": "2026-12-15T18:00:00+00:00",
+      "id": "789bf6be4d7b4155bfd6bf605f52b70c1786ef5d561856e77ffabc3dcde22b44",
+      "registration_url": "https://www.meetup.com/entrepreneurnetworkinggroup/events/317582761/",
+      "sent_at": "2026-12-13T01:16:38.387864+00:00",
+      "source": "Meetup",
+      "title": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!"
+    },
+    {
+      "date": "2026-12-16T19:00:00+00:00",
+      "id": "a2270ed30c639da87cf2d95278ce3c66ef75229b8e20b6e7ae5f4c07473792a6",
+      "registration_url": "https://www.meetup.com/data-science-dojo-washington-dc/events/317760481/",
+      "sent_at": "2026-12-13T01:16:38.387864+00:00",
+      "source": "Meetup",
+      "title": "Build Self-Improving AI Agents: Turn Failing Traces Into Higher pass@k"
+    },
+    {
+      "date": "2026-12-18T15:00:00+00:00",
+      "id": "1227c910b21fde3d4930e9d7a57ab7346367829f99a77c31de78fd7098ae1800",
+      "registration_url": "https://www.meetup.com/meetup-group-xfwllgfg/events/317551947/",
+      "sent_at": "2026-12-13T01:16:38.387864+00:00",
+      "source": "Meetup",
+      "title": "Empower Decision Makers with Generative AI"
+    },
+    {
+      "date": "2026-12-21T17:00:00+00:00",
+      "id": "4efe5f5b46f62b6fdfd066eb1ace7681d80509d131f41fd4370759ac5f9feee6",
+      "registration_url": "https://www.meetup.com/the-ai-briefing-room/events/317707368/",
+      "sent_at": "2026-12-13T01:16:38.387864+00:00",
+      "source": "Meetup",
+      "title": "Lead Like You Have a Chief of Staff: The AI Workshop for CEOs [ONLINE]"
+    },
+    {
+      "date": "2026-12-28T17:00:00+00:00",
+      "id": "777afdedf68dccd348b1e6fe468212e166e0f38e07bc9cfd253ff0fc9d236df0",
+      "registration_url": "https://www.meetup.com/the-ai-briefing-room/events/317707400/",
+      "sent_at": "2026-12-13T01:16:38.387864+00:00",
+      "source": "Meetup",
+      "title": "Take Fridays Back: A Time-Saving AI Session for Owners [ONLINE]"
+    },
+    {
+      "date": "2027-01-07T17:00:00+00:00",
+      "id": "4b5b0fd83a01d56000498b19212dfa53d548257cd57736d4525fbca64df9810b",
+      "registration_url": "https://www.meetup.com/the-ai-briefing-room/events/317789740/",
+      "sent_at": "2026-12-13T01:16:38.387864+00:00",
+      "source": "Meetup",
+      "title": "People Plus AI: How Small Teams Get More Done [ONLINE]"
     }
   ]
 }
