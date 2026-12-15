@@ -2263,6 +2263,30 @@
       "sent_at": "2026-12-13T01:16:38.387864+00:00",
       "source": "Meetup",
       "title": "People Plus AI: How Small Teams Get More Done [ONLINE]"
+    },
+    {
+      "date": "2026-12-17T17:00:00+00:00",
+      "id": "f60b4c7b9402aa79f7521da88b0a196493855f583393c4cbfc640cdd5e7de321",
+      "registration_url": "https://www.meetup.com/denver-startup-idea-to-ipo/events/316498276/",
+      "sent_at": "2026-12-15T06:46:58.288814+00:00",
+      "source": "Meetup",
+      "title": "AI UNLEASHED SUMMIT!"
+    },
+    {
+      "date": "2026-12-24T20:00:00+00:00",
+      "id": "7adc656331835eb207a345b0dbf61c84de2c343d9d1a4f3e359e5d23aed78a59",
+      "registration_url": "https://www.meetup.com/denver-startup-idea-to-ipo/events/316571056/",
+      "sent_at": "2026-12-15T06:46:58.288814+00:00",
+      "source": "Meetup",
+      "title": "AI Professional Certification Summit!"
+    },
+    {
+      "date": "2026-12-26T17:00:00+00:00",
+      "id": "a67dfb3eb700affc1fd1076d20382bfe0013a7f1b7b7a56b0480689c6032b56c",
+      "registration_url": "https://www.meetup.com/the-ai-salon/events/317155965/",
+      "sent_at": "2026-12-15T06:46:58.288814+00:00",
+      "source": "Meetup",
+      "title": "It's the End of AI As We Know It Party"
     }
   ]
 }
