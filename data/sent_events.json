@@ -2287,6 +2287,22 @@
       "sent_at": "2026-12-15T06:46:58.288814+00:00",
       "source": "Meetup",
       "title": "It's the End of AI As We Know It Party"
+    },
+    {
+      "date": "2026-12-17T22:00:00+00:00",
+      "id": "e4dd14b99e4534553e7b446390c5476d8a56acdb2f498f8ee1565dd8c412d52a",
+      "registration_url": "https://www.meetup.com/aws-user-group-des-moines/events/317792298/",
+      "sent_at": "2026-12-16T19:30:07.884681+00:00",
+      "source": "Meetup",
+      "title": "Build Your Last-Minute Holiday Helper on AWS"
+    },
+    {
+      "date": "2027-01-01T01:45:00+00:00",
+      "id": "3da328b8cb3bb8756d4795c8d6aec887b9d6df71fa92462cafc06377799e8438",
+      "registration_url": "https://www.meetup.com/cedarrapidsfreemeditation/events/313327380/",
+      "sent_at": "2026-12-16T19:30:07.884681+00:00",
+      "source": "Meetup",
+      "title": "\u262e\ufe0fLet's Meditate New Year Eve. Celebrate within \u2764\ufe0f"
     }
   ]
 }
