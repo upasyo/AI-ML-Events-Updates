@@ -2303,6 +2303,30 @@
       "sent_at": "2026-12-16T19:30:07.884681+00:00",
       "source": "Meetup",
       "title": "\u262e\ufe0fLet's Meditate New Year Eve. Celebrate within \u2764\ufe0f"
+    },
+    {
+      "date": "2026-12-23T17:00:00+00:00",
+      "id": "ba2d4baa9b87ef2882bc1fa9449bd35d57427bd529dff8ed18e51543093d5a86",
+      "registration_url": "https://www.meetup.com/ac-rdu/events/317661834/",
+      "sent_at": "2026-12-21T19:09:53.405430+00:00",
+      "source": "Meetup",
+      "title": "AI for Your First Job or Internship - Start Your Career with AI Skills"
+    },
+    {
+      "date": "2026-12-24T17:00:00+00:00",
+      "id": "a01b8005df34a9b6821887c1f9d2c42d52397cf00d5210db2781f9a8175c1730",
+      "registration_url": "https://www.meetup.com/nc-startup-idea-to-ipo/events/317704055/",
+      "sent_at": "2026-12-21T19:09:53.405430+00:00",
+      "source": "Meetup",
+      "title": "AI Professional Certification Summit!"
+    },
+    {
+      "date": "2027-01-05T17:00:00+00:00",
+      "id": "3e2e3be5c048b0da6684a74f286e1cab4e74a685aa9b44c2e9b6cf2dded5fcd4",
+      "registration_url": "https://www.meetup.com/ac-rdu/events/317850069/",
+      "sent_at": "2026-12-21T19:09:53.405430+00:00",
+      "source": "Meetup",
+      "title": "AI for Marketers - Put AI to Work in Your Everyday Marketing"
     }
   ]
 }
