@@ -2367,6 +2367,22 @@
       "sent_at": "2026-12-23T16:42:47.224996+00:00",
       "source": "Meetup",
       "title": "Is Your Author Website Ready for the AI Age?"
+    },
+    {
+      "date": "2026-12-31T17:00:00+00:00",
+      "id": "2e0ca2326e4233485a2a734804e3a7f9c4dc830ec6bfa7ebecfb4400267d37c4",
+      "registration_url": "https://www.meetup.com/nc-startup-idea-to-ipo/events/317790769/",
+      "sent_at": "2026-12-25T16:39:53.151906+00:00",
+      "source": "Meetup",
+      "title": "AI UNLEASHED SUMMIT!"
+    },
+    {
+      "date": "2027-01-07T17:00:00+00:00",
+      "id": "c73475fa79d1848a175316464e0448566bcb12db3deed39f0ab8fc72cc5f3e3e",
+      "registration_url": "https://www.meetup.com/nc-startup-idea-to-ipo/events/317875524/",
+      "sent_at": "2026-12-25T16:39:53.151906+00:00",
+      "source": "Meetup",
+      "title": "AI Professional Certification Summit!"
     }
   ]
 }
