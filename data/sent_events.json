@@ -2383,6 +2383,54 @@
       "sent_at": "2026-12-25T16:39:53.151906+00:00",
       "source": "Meetup",
       "title": "AI Professional Certification Summit!"
+    },
+    {
+      "date": "2026-12-27T22:00:00+00:00",
+      "id": "7939ff5f9976adf37452a2d96ea0923d230b1f43497e0fded144d98064753f03",
+      "registration_url": "https://www.meetup.com/meetup-group-philosophy101/events/317728545/",
+      "sent_at": "2026-12-27T16:19:57.376217+00:00",
+      "source": "Meetup",
+      "title": "Discussion Forum: How Should we Regulate AI?"
+    },
+    {
+      "date": "2026-12-31T17:00:00+00:00",
+      "id": "9babdc9e2e5e54d0b62889815191b73c46311b9e5419ee2cdacfe2cdc1220ebc",
+      "registration_url": "https://www.meetup.com/portland-idea-to-ipo/events/317790773/",
+      "sent_at": "2026-12-27T16:19:57.376217+00:00",
+      "source": "Meetup",
+      "title": "AI UNLEASHED SUMMIT!"
+    },
+    {
+      "date": "2027-01-02T19:00:00+00:00",
+      "id": "370a9207e06eeedf73be9d6163418d37cbf408f02a748e841e6ae77045d28d46",
+      "registration_url": "https://www.meetup.com/meetup-group-philosophy101/events/317813513/",
+      "sent_at": "2026-12-27T16:19:57.376217+00:00",
+      "source": "Meetup",
+      "title": "Consciousness and Artificial Intelligence: Fundamental Philosophical Questions"
+    },
+    {
+      "date": "2027-01-05T17:00:00+00:00",
+      "id": "ba6d974a2ff06db4fcc05c1f59c8b093fb7779fae742a2418e3d4a8b1e78386c",
+      "registration_url": "https://www.meetup.com/ac-pdx/events/317850074/",
+      "sent_at": "2026-12-27T16:19:57.376217+00:00",
+      "source": "Meetup",
+      "title": "AI for Marketers - Put AI to Work in Your Everyday Marketing"
+    },
+    {
+      "date": "2027-01-07T17:00:00+00:00",
+      "id": "c260add17518c506663e6dba7b961664b12383c2a23cd8af5a989b4a97cd40ba",
+      "registration_url": "https://www.meetup.com/portland-idea-to-ipo/events/317875512/",
+      "sent_at": "2026-12-27T16:19:57.376217+00:00",
+      "source": "Meetup",
+      "title": "AI Professional Certification Summit!"
+    },
+    {
+      "date": "2027-01-08T21:00:00+00:00",
+      "id": "f2717e33c0f1a92aa9dd820a3071eeff6a825009e63c75f4a79a4258c5afcf69",
+      "registration_url": "https://www.meetup.com/the-tech-academy-free-class/events/317778942/",
+      "sent_at": "2026-12-27T16:19:57.376217+00:00",
+      "source": "Meetup",
+      "title": "Tech Talk: Building for the Web in the Age of AI with Raymond Camden"
     }
   ]
 }
