@@ -2431,6 +2431,14 @@
       "sent_at": "2026-12-27T16:19:57.376217+00:00",
       "source": "Meetup",
       "title": "Tech Talk: Building for the Web in the Age of AI with Raymond Camden"
+    },
+    {
+      "date": "2027-01-18T20:00:00+00:00",
+      "id": "177f467e9065e50f5d7436bc67293af69466001aa76b6320e96323414197ce30",
+      "registration_url": "https://www.meetup.com/washington-smart-growth-success-hub/events/317850543/",
+      "sent_at": "2026-12-28T20:08:04.780578+00:00",
+      "source": "Meetup",
+      "title": "How to Build an AI-Powered Business in 2027 Without Starting From Scratch"
     }
   ]
 }
