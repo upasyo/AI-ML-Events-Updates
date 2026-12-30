@@ -2439,6 +2439,22 @@
       "sent_at": "2026-12-28T20:08:04.780578+00:00",
       "source": "Meetup",
       "title": "How to Build an AI-Powered Business in 2027 Without Starting From Scratch"
+    },
+    {
+      "date": "2027-01-03T22:00:00+00:00",
+      "id": "c8f26ab598e59487d9780f312fc33810f036d295f9edb73dcc4b51cc8c5f0417",
+      "registration_url": "https://www.meetup.com/meetup-group-philosophy101/events/317728546/",
+      "sent_at": "2026-12-30T17:07:07.882118+00:00",
+      "source": "Meetup",
+      "title": "Discussion Forum: Labor justice, AI and the future of work"
+    },
+    {
+      "date": "2027-01-06T20:00:00+00:00",
+      "id": "b23f17a8cae65dc16f3efeec8a005d463316c4426b929519c48f0f0fdaa4a879",
+      "registration_url": "https://www.meetup.com/networkafterwork-portland-networking-events/events/318013782/",
+      "sent_at": "2026-12-30T17:07:07.882118+00:00",
+      "source": "Meetup",
+      "title": "What Can AI Do for Me? | Free Live Webinar for Beginners"
     }
   ]
 }
