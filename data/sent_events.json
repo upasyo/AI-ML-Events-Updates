@@ -2455,6 +2455,14 @@
       "sent_at": "2026-12-30T17:07:07.882118+00:00",
       "source": "Meetup",
       "title": "What Can AI Do for Me? | Free Live Webinar for Beginners"
+    },
+    {
+      "date": "2027-01-19T17:00:00+00:00",
+      "id": "55b4effb5e96f67d3a1382c21e8e338371b0db8877c8ab0934ad37cdc250809c",
+      "registration_url": "https://www.meetup.com/ac-rdu/events/318019627/",
+      "sent_at": "2026-12-31T17:19:05.527154+00:00",
+      "source": "Meetup",
+      "title": "SheLeads - AI at Work for Working Women"
     }
   ]
 }
